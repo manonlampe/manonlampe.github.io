@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Aromis — Manon Lampe</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body class="home-page narration-project-page project-3d-page">
+	<header class="home-header">
+		<a href="index.html" class="home-brand">Manon Lampe</a>
+		<nav aria-label="Navigation principale">
+			<a href="index.html">HOME</a>
+			<a href="Epsaa.html">EPSAA</a>
+			<a href="about.html">ABOUT</a>
+		</nav>
+	</header>
+
+	<main class="narration-project-main">
+		<section class="narration-project-intro" aria-labelledby="project-3d-title">
+			<h1 id="project-3d-title">Aromis <span class="project-status">travail en cours</span></h1>
+			<p>
+				Conception et réalisation intégrale d'un étui-fourreau à tiroir coulissant pour une Collection Épicée, d'un assortiment de trois tablettes de chocolat (Lait-Vanille, Noir-Gingembre, Blanc-Cardamome). Le travail a débuté par la modélisation 3D de la structure sous Blender, suivie de la création complète du design graphique sous Adobe Illustrator. L'objet sera animé pour mettre en scène le coulissement et l'ouverture du fourreau et des chocolats.
+			</p>
+		</section>
+
+		<section class="narration-project-gallery" aria-label="Rendu du projet 3D">
+			<figure class="narration-project-scene project-3d-image project-3d-image-v3">
+				<img src="Images/image3DV3.png" alt="Nouvelle version du rendu 3D du coffret Aromis">
+			</figure>
+			<figure class="narration-project-scene project-3d-image">
+				<img src="Images/image3djaune.png" alt="Rendu 3D d’un coffret de chocolats et de son emballage">
+			</figure>
+		</section>
+		<p class="project-3d-animation">Animation</p>
+		<section class="project-3d-animation-video" aria-label="Animation du projet Aromis">
+			<video class="project-3d-hover-video" muted loop playsinline preload="none" aria-label="Vidéo Aromis">
+				<source src="video/aromisvideo.mp4" type="video/mp4">
+			</video>
+		</section>
+		<section class="project-3d-blender-image" aria-label="Image Blender du projet Aromis">
+			<img src="Images/blender.png" alt="Capture de modélisation du projet Aromis dans Blender">
+		</section>
+	</main>
+	<script>
+		const aromisVideo = document.querySelector(".project-3d-hover-video");
+		let isAromisHovered = false;
+
+		aromisVideo.addEventListener("pointerenter", (event) => {
+			if (event.pointerType !== "mouse") return;
+			isAromisHovered = true;
+			aromisVideo.play().then(() => {
+				if (!isAromisHovered) {
+					aromisVideo.pause();
+					aromisVideo.currentTime = 0;
+				}
+			}).catch((error) => {
+				if (error.name === "AbortError") return;
+				console.error("Impossible de lire la vidéo Aromis.", error);
+			});
+		});
+
+		aromisVideo.addEventListener("pointerleave", (event) => {
+			if (event.pointerType !== "mouse") return;
+			isAromisHovered = false;
+			aromisVideo.pause();
+			aromisVideo.currentTime = 0;
+		});
+	</script>
+</body>
+</html>

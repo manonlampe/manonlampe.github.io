@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Women can be... — Manon Lampe</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body class="home-page narration-project-page after-effect-project-page">
+	<header class="home-header">
+		<a href="index.html" class="home-brand">Manon Lampe</a>
+		<nav aria-label="Navigation principale">
+			<a href="index.html">HOME</a>
+			<a href="Epsaa.html">EPSAA</a>
+			<a href="about.html">ABOUT</a>
+		</nav>
+	</header>
+
+	<main class="narration-project-main">
+		<section class="narration-project-intro" aria-labelledby="after-effect-title">
+			<h1 id="after-effect-title">Women can be...</h1>
+			<p>
+				Ce projet est une expérimentation After Effects à travers une courte animation low pixel pour un panneau LED, avec comme contrainte un petit format de 85 × 85 pixels. Je voulais que mon projet parle de quelque chose ; j’ai donc choisi de mettre en avant les femmes et ce qu’elles peuvent être, puisque c’est un sujet très lié à l’actualité.
+			</p>
+		<img class="after-effect-brief-image" src="Images/brief%20tableau%20led%20.png" alt="Brief du projet Women can be pour un tableau LED">
+		</section>
+
+		<section class="after-effect-project-mockup" aria-label="Mockup du projet Women can be">
+			<video class="after-effect-project-video after-effect-hover-video" muted loop playsinline preload="none" aria-label="Animation Women can be">
+				<source src="video/mockup%20women.mp4" type="video/mp4">
+			</video>
+		</section>
+
+		<p class="after-effect-format">Projet au format 85 × 85 pixels</p>
+
+		<section class="after-effect-portrait-video" aria-label="Vidéo Women au format horizontal">
+			<video controls playsinline preload="metadata" aria-label="Vidéo Women">
+				<source src="video/women.mp4" type="video/mp4">
+			</video>
+		</section>
+
+		<p class="after-effect-inspiration"><strong>Inspiration</strong></p>
+
+		<section class="after-effect-inspiration-videos" aria-label="Vidéos d’inspiration">
+			<figure>
+				<video class="after-effect-hover-video" muted loop playsinline preload="none" aria-label="Vidéo Femmebit de Leni Gao">
+					<source src="video/femmebit%20Leni%20Gao.mov">
+				</video>
+				<figcaption>Femmebit — Leni Gao</figcaption>
+			</figure>
+			<figure>
+				<video class="after-effect-hover-video" muted loop playsinline preload="none" aria-label="Vidéo Her Title Sequence d’Eliot Fograty">
+					<source src="video/her%20titlesequence.mov">
+				</video>
+				<figcaption>Her Title Sequence — Eliot Fograty</figcaption>
+			</figure>
+		</section>
+
+		<section class="after-effect-grow-azma" aria-label="Photos Grow Azma">
+			<div class="after-effect-grow-azma-gallery">
+				<img src="Images/Grow%20Azma%201.jpg" alt="Photo Grow Azma 1">
+				<img src="Images/growazma2.jpg" alt="Photo Grow Azma 2">
+				<img src="Images/grow%20azma%203.jpg" alt="Photo Grow Azma 3">
+			</div>
+			<p>GROW AZMA</p>
+		</section>
+	</main>
+	<script>
+		document.querySelectorAll(".after-effect-hover-video").forEach((video) => {
+			let isHovered = false;
+
+			video.addEventListener("pointerenter", (event) => {
+				if (event.pointerType !== "mouse") return;
+				isHovered = true;
+				video.play().then(() => {
+					if (!isHovered) {
+						video.pause();
+						video.currentTime = 0;
+					}
+				}).catch((error) => {
+					if (error.name === "AbortError") return;
+					console.error("Impossible de lire une vidéo du projet Women.", error);
+				});
+			});
+
+			video.addEventListener("pointerleave", (event) => {
+				if (event.pointerType !== "mouse") return;
+				isHovered = false;
+				video.pause();
+				video.currentTime = 0;
+			});
+		});
+	</script>
+</body>
+</html>
