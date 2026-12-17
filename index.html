@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Un fait divers fictif raconté sous la forme d'un article de presse.">
+  <title>Un homme retrouvé sans vie dans son appartement — Le Courrier du Parc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="script.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Le Courrier du Parc, accueil">
+      <span class="brand-mark" aria-hidden="true">CP</span>
+      <span class="brand-name">Le Courrier <span>du Parc</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#article">À la une</a>
+      <a href="#article">Faits divers</a>
+      <a href="#a-propos">Le journal</a>
+    </nav>
+    <a class="edition" href="#article">Édition locale <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <div class="article-shell">
+      <div class="breadcrumb"><a href="#article">Accueil</a><span aria-hidden="true">/</span><a href="#article">Faits divers</a></div>
+
+      <article id="article">
+        <div class="article-heading">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> FAIT DIVERS <span class="eyebrow-divider">•</span> BELLE-RIVE</div>
+          <h1>Un homme retrouvé sans vie dans son appartement, une enquête ouverte</h1>
+          <p class="standfirst">Alertés par des voisins, les secours ont découvert le corps de Thomas Desmore, 23 ans, dans son logement, mercredi soir. Les circonstances de son décès restent à établir.</p>
+          <div class="byline">
+            <div class="author-avatar" aria-hidden="true">ML</div>
+            <div class="author-details"><span>Par <strong>Margot Lenoir</strong></span><span class="article-date">Jeudi 14 novembre 2024 · 09 h 18 · Lecture : 3 min</span></div>
+            <button class="share-button" type="button" aria-label="Partager l’article" onclick="navigator.clipboard?.writeText(location.href).then(() => { this.textContent = 'Lien copié'; setTimeout(() => { this.textContent = 'Partager ↗'; }, 1800); })">Partager ↗</button>
+          </div>
+        </div>
+
+        <div class="article-layout">
+          <aside class="article-aside">
+            <div class="aside-rule"></div>
+            <span class="aside-label">EN BREF</span>
+            <p>Les enquêteurs ne privilégient aucune hypothèse à ce stade.</p>
+            <div class="aside-rule"></div>
+            <span class="aside-label">À LIRE AUSSI</span>
+            <a class="related-link" href="#a-propos">Le rôle des voisins dans les appels aux secours <span aria-hidden="true">→</span></a>
+          </aside>
+
+          <div class="article-copy">
+            <p class="lead"><span class="dropcap">T</span>homas Desmore, 23 ans, a été retrouvé mort dans son appartement, mercredi soir, dans le quartier des Tilleuls à Belle-Rive. Les secours, dépêchés sur place peu après 20 heures, n’ont pas pu le réanimer.</p>
+            <p>Ce sont des habitants de l’immeuble qui ont donné l’alerte, inquiets de ne plus avoir de nouvelles de leur voisin depuis plusieurs jours. Les pompiers ont accédé au logement avec l’aide des services de police.</p>
+            <p>« On le croisait souvent dans l’escalier. C’était quelqu’un de discret », raconte une résidente, encore sous le choc. Dans la petite rue, le calme est revenu jeudi matin, même si plusieurs voisins disent avoir été réveillés par l’intervention.</p>
+
+            <h2>Les circonstances restent à déterminer</h2>
+            <p>Une enquête a été ouverte afin d’établir les circonstances du décès. À ce stade, les autorités n’ont communiqué aucun élément permettant de privilégier une piste. Des examens doivent être réalisés et les témoignages du voisinage seront recueillis.</p>
+            <p>Le parquet de Belle-Rive n’a pas souhaité faire de commentaire supplémentaire. L’enquête se poursuit afin de préciser les circonstances du décès de Thomas Desmore.</p>
+
+            <div class="article-end"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer id="a-propos">
+    <a class="brand footer-brand" href="#article"><span class="brand-mark" aria-hidden="true">CP</span><span class="brand-name">Le Courrier <span>du Parc</span></span></a>
+    <span class="footer-copy">© 2024</span>
+  </footer>
+</body>
+</html>
